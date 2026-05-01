@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\prohy\\OneDrive\\Desktop\\DVLD\\BackEnd\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5FCB6DBB-6F0B-51F3-3D95-D993C7949C9B}|DVLD.DataAccessLayer\\DVLD.DataAccessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\dvld\\backend\\dvld.dataaccesslayer\\crudoperationswithado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FCB6DBB-6F0B-51F3-3D95-D993C7949C9B}|DVLD.DataAccessLayer\\DVLD.DataAccessLayer.csproj|solutionrelative:dvld.dataaccesslayer\\crudoperationswithado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5FCB6DBB-6F0B-51F3-3D95-D993C7949C9B}|DVLD.DataAccessLayer\\DVLD.DataAccessLayer.csproj|c:\\users\\prohy\\onedrive\\desktop\\dvld\\backend\\dvld.dataaccesslayer\\genericadomethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5FCB6DBB-6F0B-51F3-3D95-D993C7949C9B}|DVLD.DataAccessLayer\\DVLD.DataAccessLayer.csproj|solutionrelative:dvld.dataaccesslayer\\genericadomethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -19,6 +23,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CrudOperationsWithAdo.cs",
+              "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DVLD\\BackEnd\\DVLD.DataAccessLayer\\CrudOperationsWithAdo.cs",
+              "RelativeDocumentMoniker": "DVLD.DataAccessLayer\\CrudOperationsWithAdo.cs",
+              "ToolTip": "C:\\Users\\prohy\\OneDrive\\Desktop\\DVLD\\BackEnd\\DVLD.DataAccessLayer\\CrudOperationsWithAdo.cs",
+              "RelativeToolTip": "DVLD.DataAccessLayer\\CrudOperationsWithAdo.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T11:45:15.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "GenericAdoMethods.cs",
               "DocumentMoniker": "C:\\Users\\prohy\\OneDrive\\Desktop\\DVLD\\BackEnd\\DVLD.DataAccessLayer\\GenericAdoMethods.cs",
               "RelativeDocumentMoniker": "DVLD.DataAccessLayer\\GenericAdoMethods.cs",
@@ -26,8 +43,7 @@
               "RelativeToolTip": "DVLD.DataAccessLayer\\GenericAdoMethods.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T15:31:18.058Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-06T15:31:18.058Z"
             }
           ]
         }
